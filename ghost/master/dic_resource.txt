@@ -1,0 +1,48 @@
+
+＃sstpなどで%usernameが指定されたときに必要
+＠username
+（ユーザ名）
+
+＠sakura.recommendbuttoncaption
+連絡先
+
+＠sakura.portalbuttoncaption
+リンク集
+
+
+
+＊sakura.recommendsites
+配布元
+https://lnx.flop.jp/
+
+＊sakura.recommendsites
+更新履歴
+https://lost-nd-xxx.hateblo.jp/category/%e3%82%b4%e3%83%bc%e3%82%b9%e3%83%88%e6%9b%b4%e6%96%b0%ef%bc%9a%e7%84%a1%e7%9f%a5%e7%84%a1%e8%83%bd
+
+＊sakura.recommendsites
+-
+
+＊sakura.recommendsites
+作者へ連絡φ（メールフォームφ）
+https://lnx.flop.jp/form/postmail.html
+
+
+
+＊sakura.portalsites
+　追加シェル
+
+＊sakura.portalsites
+「TIA」配布元　―　n
+http://yyy.tsuchigumo.com/n/
+
+＊sakura.portalsites
+「plant」※ゴースト作者サイトにて代理配布中
+http://lnx.flop.jp/ukgk/nowish.htm#shell
+
+＊sakura.portalsites
+「Margarete」配布元　―　AS PIE
+https://nanjo-as-pie.jimdofree.com/
+
+＊sakura.portalsites
+「屋上の狂人」配布元　―　逆光ツヴェート
+http://wei.xxxxxxxx.jp/

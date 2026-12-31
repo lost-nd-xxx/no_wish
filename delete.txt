@@ -1,0 +1,10 @@
+about_FSW.txt
+about_license_FAQ.txt
+developer_options.txt
+ghost\master\ssorc.ico
+ghost\master\ssu.dll
+ghost\master\dics_system.txt
+ghost\master\dic_test.txt
+ghost\master\satori_license.txt
+shell\kari\
+ghost\master\dic_kill_taboo.txt

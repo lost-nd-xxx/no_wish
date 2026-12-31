@@ -1,0 +1,5 @@
+charset,Shift_JIS
+type,ghost
+name,全治全快中庸中立無知無能
+directory,no_wish
+refresh,0

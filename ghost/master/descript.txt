@@ -1,0 +1,15 @@
+charset,Shift_JIS
+
+craftman,lost_nd_xxx
+craftmanw,ろすえん
+craftmanurl,https://lnx.flop.jp/
+homeurl,https://lnx.flop.jp/ukgk/ghost/no_wish/
+
+name,全治全快中庸中立無知無能
+type,ghost
+
+sakura.name,カナタノカナタ
+kero.name,鏡
+
+shiori,satori.dll
+icon,zcm.ico
