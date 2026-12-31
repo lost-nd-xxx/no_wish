@@ -1,440 +1,440 @@
 
-���Ƃ����
-�iwhenlist,�iSender�j,==SSP,script:\e,embryo,�����ĕ���,crow,�����ĕ���,�����ĕ���j
-���I�����㉽���\����������p
-���g�p��F�@\q[����,�i�Ƃ����j]
+＠とじるよ
+（whenlist,（Sender）,==SSP,script:\e,embryo,消して閉じる,crow,消して閉じる,消して閉じる）
+＃選択肢後何も表示せず閉じる用
+＃使用例：　\q[閉じる,（とじるよ）]
 
-�������ĕ���
+＊消して閉じる
 \c\b[-1]\0\c\b[-1]
-���I�����㉽���\�������i���ʂ������j����p/SSP�ȊO
+＃選択肢後何も表示せず（文面を消しつつ）閉じる用/SSP以外
 
 
 
-��OnSatoriLoad
-�����u���v�̏d�����	�L���A�N����
-���P��Q�u���v�̏d�����	�L���A�N����
-���R�~���j�P�[�g�̌������@�����v������
+＊OnSatoriLoad
+＄文「＊」の重複回避	有効、起動中
+＄単語群「＊」の重複回避	有効、起動中
+＄コミュニケートの検索方法＝合計文字数
 
 
 
-��OnFirstBoot
-�F\0���܂����킽�����E���ɂ����񂾂ˁH
-�i�Q�j������A�R�[�q�[�ł����݂Ȃ���������b�����I
+＊OnFirstBoot
+：\0おまえもわたしを殺しにきたんだね？
+（２）いいよ、コーヒーでも飲みながらゆっくり話そう！
 
 
 
-���N��
-�F�i�N���R�����g�j
+＊起動
+：（起動コメント）
 
-���N���R�����g
-���܂�������Ȃ��˂��B
-�i�P�j�R�[�q�[�����܂Ȃ��Ɩ���Ȃ����������񂾂�B
-�₠�B���₪�����ˁB\n\n[half]�킽���ɐH�ׂ��邩�A�A�邩�A�D���ȕ���I�ԂƂ�����B
-�����A����͂킽���ɑ΂��鍉��Ȃ񂾂ˁH\n\n[half]����B�m���Ă��B
-�i�P�j����ł���B�����Ă���B\n�R����B�{������B
-�i�Q�j���܂���嶂ł͂Ȃ��B\n�������΂ɔ�э��ށA�}�S�ȏ������B
-�i�S�j���܂������D�����ˁB\n�i�O�j������A����𖽎��ɂ��Ă�낤���H
-�i�O�j�݂苴���_�A�p�u���t�̌��A�J���M�������ʁB\n\n[half]�i�S�j���܂��̍s���́A�ǂ��ĂԂ̂��K�؂��Ǝv���H
+＠起動コメント
+おまえもこりないねえ。
+（１）コーヒーを飲まないと眠れない女がいたんだよ。
+やあ。来やがったね。\n\n[half]わたしに食べられるか、帰るか、好きな方を選ぶといいよ。
+ああ、これはわたしに対する拷問なんだね？\n\n[half]うん。知ってた。
+（１）憎んでいる。愛している。\n嘘だよ。本当だよ。
+（２）おまえは蠍ではない。\nただ焚火に飛び込む、凡百な小虫だ。
+（４）おまえも物好きだね。\n（０）今から、それを命取りにしてやろうか？
+（０）吊り橋理論、パブロフの犬、カリギュラ効果。\n\n[half]（４）おまえの行動は、どう呼ぶのが適切だと思う？
 
 
 
-��OnClose
-��_tmp	
-�F�i��邢��߁j\w9\w9
+＊OnClose
+＄_tmp	
+：（わるいゆめ）\w9\w9
 
-����邢���
-�悫�������K��񂱂Ƃ��B
-���������܂������܂��悤�ɁB
+＠わるいゆめ
+よき悪夢が訪れんことを。
+悪夢がおまえを守りますように。
 Have a bad dream!
-�ł͂܂��B�����̒��ő҂��Ă����B
-�킽���̎E�ӂ�Y���ȁB\n��������Έ����ŉ��B
-�E�ӂƈ���̈Ⴂ���A�l���Ă����Ȃ����B
+ではまた。悪夢の中で待っているよ。
+わたしの殺意を忘れるな。\nそうすれば悪夢で会える。
+殺意と愛情の違いを、考えておきなさい。
 
-��OnClose
-��_tmp	
-�F�i��������ȁj\w9\w9
+＊OnClose
+＄_tmp	
+：（もうくんな）\w9\w9
 
-�����������
-������x�Ɨ���Ȃ�B
-������x�Ɨ���Ȃ�B\n�i�R�j�킽���ɂ����Ċ���͂���B
-�܂����ɂ����̂łȂ���΁A��������Ȃ�B
-�킽�������܂����E�������Ǝv���Ă��邾�Ȃ�āA���܂��͎v��Ȃ��̂��낤�ˁB\n���x���x���x�E����Ă��B
-�R�����Ӗ��Ȃ��Ƃ��A�����Ă��Ȃ��͂��Ȃ̂�����ǂˁB
+＠もうくんな
+もう二度と来るなよ。
+もう二度と来るなよ。\n（３）わたしにだって感情はある。
+また死にたいのでなければ、もう来るなよ。
+わたしがおまえを殺したいと思っているだなんて、おまえは思わないのだろうね。\n何度何度何度殺されても。
+嘘も無意味なことも、言っていないはずなのだけれどね。
 
 
 
-��OnGhostChanged
-�����O�̃S�[�X�g	�ivncall,EscapeSakuraScript,�q�O�j
-�����O�̃S�[�X�g�̔���	�ivncall,EscapeSakuraScript,�q�P�j
-���i���O�̃S�[�X�g�j����ύX
-��OnBoot
+＊OnGhostChanged
+＄直前のゴースト	（vncall,EscapeSakuraScript,Ｒ０）
+＄直前のゴーストの発言	（vncall,EscapeSakuraScript,Ｒ１）
+＞（直前のゴースト）から変更
+＞OnBoot
 
-��OnGhostChanging
-������̃S�[�X�g	�ivncall,EscapeSakuraScript,�q�O�j
-���i����̃S�[�X�g�j�֕ύX
-��OnClose
+＊OnGhostChanging
+＄直後のゴースト	（vncall,EscapeSakuraScript,Ｒ０）
+＞（直後のゴースト）へ変更
+＞OnClose
 
-��OnMouseDoubleClick
-��OnTalk
+＊OnMouseDoubleClick
+＞OnTalk
 
-��OnVanished
-�F������ł������Ԃ���̂ˁB
-�킩���H
+＊OnVanished
+：いくらでも生き返るものね。
+わかるよ？
 
-��OnVanishSelecting
-�F�i�Q�j���܂��ɂ킽�����E����Ǝv�������ԈႢ���B
+＊OnVanishSelecting
+：（２）おまえにわたしが殺せると思ったら大間違いだ。
 
-��OnVanishSelected
-�F����Ȃǖ����ˁH\w9\w9\![vanishbymyself]
+＊OnVanishSelected
+：後悔など無いね？\w9\w9\![vanishbymyself]
 
-��OnVanishCancel
-�F�i�Q�j���_������B
+＊OnVanishCancel
+：（２）落胆したよ。
 
-��OnVanishButtonHold
-�F�i�P�j���������C�����ɂȂꂽ��B
+＊OnVanishButtonHold
+：（１）懐かしい気持ちになれたよ。
 
-��OnGhostCalled
-��OnBoot
+＊OnGhostCalled
+＞OnBoot
 
 
 
-��OnNotifySelfInfo
-��_s_tmp	�ivncall,EscapeSakuraScript,�q�R�j
-��_b_tmp	�ivncall,EscapeSakuraScript,�q�T�j
-����O�̃V�F��	�iwhen,�ivncall,equal,_s_tmp,���݂̃V�F���j==1,�i��O�̃V�F���j,�i���݂̃V�F���j�j
-�����݂̃V�F��	�i_s_tmp�j
-����O�̃o���[��	�iwhen,�ivncall,equal,_b_tmp,���݂̃o���[���j==1,�i��O�̃o���[���j,�i���݂̃o���[���j�j
-�����݂̃o���[��	�i_b_tmp�j
-��_s_tmp	
-��_b_tmp	
-���Q�x�A���œ������O��������u��O�́`�v�͍X�V����܂���
+＊OnNotifySelfInfo
+＄_s_tmp	（vncall,EscapeSakuraScript,Ｒ３）
+＄_b_tmp	（vncall,EscapeSakuraScript,Ｒ５）
+＄一つ前のシェル	（when,（vncall,equal,_s_tmp,現在のシェル）==1,（一つ前のシェル）,（現在のシェル））
+＄現在のシェル	（_s_tmp）
+＄一つ前のバルーン	（when,（vncall,equal,_b_tmp,現在のバルーン）==1,（一つ前のバルーン）,（現在のバルーン））
+＄現在のバルーン	（_b_tmp）
+＄_s_tmp	
+＄_b_tmp	
+＃２度連続で同じ名前が来たら「一つ前の～」は更新されません
 
-��OnBalloonChange
-���o���[���؂�ւ������i���݂̃o���[���j
-�F�u�i���݂̃o���[���j�v���B\n[half]
-���グ�ނ��グ�ށB
+＊OnBalloonChange
+＞バルーン切り替え反応（現在のバルーン）
+：「（現在のバルーン）」だ。\n[half]
+じゅげむじゅげむ。
 
 
 
-��OnShellChanging
-����O�̃V�F��	�i���݂̃V�F���j
-�����݂̃V�F��	�ivncall,EscapeSakuraScript,�q�O�j
-�������V�F������ύX	�i���݂̃V�F���j==�i��O�̃V�F���j
-���V�F�����i���݂̃V�F���j�ɕύX
-���V�F�����i��O�̃V�F���j����ύX
-�F���g��ʂ̔�܂ɋl�ߑւ����B
+＊OnShellChanging
+＄一つ前のシェル	（現在のシェル）
+＄現在のシェル	（vncall,EscapeSakuraScript,Ｒ０）
+＞同じシェルから変更	（現在のシェル）==（一つ前のシェル）
+＞シェルを（現在のシェル）に変更
+＞シェルを（一つ前のシェル）から変更
+：中身を別の皮袋に詰め替えるよ。
 
-��OnShellChanged
-�������V�F���֕ύX����	�i���݂̃V�F���j==�i��O�̃V�F���j
-���V�F�����i���݂̃V�F���j�ցi��O�̃V�F���j����ύX����
-���V�F�����i���݂̃V�F���j�ɕύX����
-�F�i�S�j�߂������[�I
+＊OnShellChanged
+＞同じシェルへ変更完了	（現在のシェル）==（一つ前のシェル）
+＞シェルを（現在のシェル）へ（一つ前のシェル）から変更完了
+＞シェルを（現在のシェル）に変更完了
+：（４）つめかえたー！
 
-�������V�F������ύX
-�F�l�߂Ȃ����B
+＊同じシェルから変更
+：詰めなおし。
 
-�������V�F���֕ύX����
-�F�ł�����B
+＊同じシェルへ変更完了
+：できたよ。
 
-���V�F����TIA�ɕύX
-���T�C�R��TIA	�i�����P�`�Q�j
-��TIA�����тӂ��[�i�T�C�R��TIA�j
+＊シェルをTIAに変更
+＄サイコロTIA	（乱数１～２）
+＞TIA反応びふぉー（サイコロTIA）
 
-���V�F����TIA�ɕύX����
-��TIA�������ӂ��[�i�T�C�R��TIA�j
+＊シェルをTIAに変更完了
+＞TIA反応あふたー（サイコロTIA）
 
-��TIA�����тӂ��[�P
-�F���ɂ��`�͂���炵���ˁB\n[half]
-�ł��킽���̓��̂͂��܂��̂��̂��B\n[half]
-���̂Ɉ˂�Ȃ����_�Ɍ`������Ƃ�����A����́\�\\w9\w9
+＊TIA反応びふぉー１
+：魂にも形はあるらしいね。\n[half]
+でもわたしの肉体はおまえのものだ。\n[half]
+肉体に依らない精神に形があるとしたら、それは――\w9\w9
 
-��TIA�������ӂ��[�P
-�F���܂��͂ǂ��v���H
+＊TIA反応あふたー１
+：おまえはどう思う？
 
-��TIA�����тӂ��[�Q
-�F���܂��̑̂ōD�����肵�Ă��邱�Ƃɂ��ĂȂ�ӂ��B\n[half]
-�����ā\�\\w9\w9
+＊TIA反応びふぉー２
+：おまえの体で好き勝手していることについてなら謝るよ。\n[half]
+だって――\w9\w9
 
-��TIA�������ӂ��[�Q
-�F�����Ă킽���́A���܂��̋A�҂ȂǁA�i�S�j���o���M���Ă��Ȃ��̂�����I
+＊TIA反応あふたー２
+：だってわたしは、おまえの帰還など、（４）微塵も信じていないのだから！
 
-���V�F�����}���A�ɕύX
-���T�C�R���}���A	�i�����P�`�Q�j
-���}���A�����тӂ��[�i�T�C�R���}���A�j
+＊シェルをマリアに変更
+＄サイコロマリア	（乱数１～２）
+＞マリア反応びふぉー（サイコロマリア）
 
-���V�F�����}���A�ɕύX����
-���}���A�������ӂ��[�i�T�C�R���}���A�j
+＊シェルをマリアに変更完了
+＞マリア反応あふたー（サイコロマリア）
 
-���}���A�����тӂ��[�P
-�F�푢�����n����̎q���h���H\n[half]
-����͑n����̈ӎv�����Ă̂��Ƃ��낤�H
+＊マリア反応びふぉー１
+：被造物が創造主の子を宿す？\n[half]
+あれは創造主の意思あってのことだろう？
 
-�����B\n[half]
-�������ˁA���܂��͂킽���̖ڂ̑O�ɂ����B\w9\w9
+ああ。\n[half]
+そうだね、おまえはわたしの目の前にいた。\w9\w9
 
-���}���A�������ӂ��[�P
-�F���܂��ɂ͂킽���������Ȃ��B\n[half]
-�킽���ɂ����܂��������Ȃ���B
+＊マリア反応あふたー１
+：おまえにはわたししかいない。\n[half]
+わたしにもおまえしかいないよ。
 
-�i�S�j�c�O�Ȃ���A�����Ɏq�{�͖�������ǂˁB
+（４）残念ながら、ここに子宮は無いけれどね。
 
-���}���A�����тӂ��[�Q
-�F���܂��͂킽���̂��Ƃ��ǂ��v���Ă���H\n[half]
-�_�ɂ���ꂽ���܂��A���܂��ɂ���ꂽ�킽���B\n[half]
-�����Ă킽���́\�\\w9\w9
+＊マリア反応びふぉー２
+：おまえはわたしのことをどう思っている？\n[half]
+神につくられたおまえ、おまえにつくられたわたし。\n[half]
+そしてわたしは――\w9\w9
 
-���}���A�������ӂ��[�Q
-�F�킽���́A���܂��̈₵�����E���A�Y��ł݂����B\n[half]
-�����A�K���A��΂ɁB
+＊マリア反応あふたー２
+：わたしは、おまえの遺した世界を、産んでみせるよ。\n[half]
+いつか、必ず、絶対に。
 
-���V�F����plant�ɕύX
-���T�C�R��plant	�i�����P�`�Q�j
-��plant�����тӂ��[�i�T�C�R��plant�j
+＊シェルをplantに変更
+＄サイコロplant	（乱数１～２）
+＞plant反応びふぉー（サイコロplant）
 
-���V�F����plant�ɕύX����
-��plant�������ӂ��[�i�T�C�R��plant�j
+＊シェルをplantに変更完了
+＞plant反応あふたー（サイコロplant）
 
-��plant�����тӂ��[�P
-�F���ꂩ����ʂɎv�����Ƃ����ł���B
-�����ɂ͂��������Ă�������B\w9\w9
+＊plant反応びふぉー１
+：だれかを特別に思うことが愛である。
+辞書にはそう書いてあったよ。\w9\w9
 
-��plant�������ӂ��[�P
-�F���ׂĂ����ʂ��Ƃ����̂́A���ʂȂ��̂������Ȃ��̂Ɠ������ƁB
+＊plant反応あふたー１
+：すべてが特別だというのは、特別なものが何もないのと同じこと。
 
-��plant�����тӂ��[�Q
-�F���܂��̐S���͂܂��A�����Ă���ˁB\w9\w9
+＊plant反応びふぉー２
+：おまえの心臓はまだ、動いているね。\w9\w9
 
-��plant�������ӂ��[�Q
-�F������O���B
-���܂����A��܂ŁA�킽���͎��˂Ȃ��̂�����B
+＊plant反応あふたー２
+：当たり前か。
+おまえが帰るまで、わたしは死ねないのだから。
 
-���V�F����Margarete�ɕύX
-���T�C�R��Margarete	�i�����P�`�Q�j
-��Margarete�����тӂ��[�i�T�C�R��Margarete�j
+＊シェルをMargareteに変更
+＄サイコロMargarete	（乱数１～２）
+＞Margarete反応びふぉー（サイコロMargarete）
 
-���V�F����Margarete�ɕύX����
-��Margarete�������ӂ��[�i�T�C�R��Margarete�j
+＊シェルをMargareteに変更完了
+＞Margarete反応あふたー（サイコロMargarete）
 
-��Margarete�����тӂ��[�P
-�F���܂��͔������ˁB
-�����炫���ƁA�����������̂͂킽�����낤�B\w9\w9
+＊Margarete反応びふぉー１
+：おまえは美しいね。
+だからきっと、悪魔だったのはわたしだろう。\w9\w9
 
-��Margarete�������ӂ��[�P
-�F����͂킽���̖ƍߕ��ł͂Ȃ��B
-���܂��̂��߂́A����B
+＊Margarete反応あふたー１
+：これはわたしの免罪符ではない。
+おまえのための、だよ。
 
-��Margarete�����тӂ��[�Q
-�F�v���o���邩���A�ڊW���Ӌ`�����������̓��̂��Ƃ��B\w9\w9
+＊Margarete反応びふぉー２
+：思い出せるかい、目蓋が意義を失ったあの日のことを。\w9\w9
 
-��Margarete�������ӂ��[�Q
-�F���h���ɂ��邽�߂̑������܂��������Ă��邩��A�킽���͏��Ȃ񂾁B
+＊Margarete反応あふたー２
+：串刺しにするための槍をおまえが持っているから、わたしは女なんだ。
 
-���V�F��������̋��l�ɕύX
-���T�C�R������̋��l	�i�����P�`�Q�j
-������̋��l�����тӂ��[�i�T�C�R������̋��l�j
+＊シェルを屋上の狂人に変更
+＄サイコロ屋上の狂人	（乱数１～２）
+＞屋上の狂人反応びふぉー（サイコロ屋上の狂人）
 
-���V�F��������̋��l�ɕύX����
-������̋��l�������ӂ��[�i�T�C�R������̋��l�j
+＊シェルを屋上の狂人に変更完了
+＞屋上の狂人反応あふたー（サイコロ屋上の狂人）
 
-������̋��l�����тӂ��[�P
-�F�i�Q�j���ǂ́A�f���Ɗ��ƌl�����B
-�a���̗L���́A�v���̈�ɂ����Ȃ��B\w9\w9
+＊屋上の狂人反応びふぉー１
+：（２）結局は、素質と環境と個人差だ。
+病識の有無は、要因の一つにすぎない。\w9\w9
 
-������̋��l�������ӂ��[�P
-�F�i�P�j������A���ׂĂ����܂��ɂȂ����񂾁B
-�킽���ɂƂ��Ă͂ˁB
+＊屋上の狂人反応あふたー１
+：（１）だから、すべてがおまえになったんだ。
+わたしにとってはね。
 
-������̋��l�����тӂ��[�Q
-�F�i�P�j�����A�L�����򉻂���l���B
-�L�^�������ĉ�₂����B\w9\w9
-
-������̋��l�������ӂ��[�Q
-�F�i�S�j�����ɂ��āA�ڂ̑O�Œm�o�ł��邨�܂��������A�킽���͐M���Ă����B
-�����ɂ��Ȃ���ΐM���Ȃ���B
+＊屋上の狂人反応びふぉー２
+：（１）ご覧、記憶が劣化する様を。
+記録したって改竄される。\w9\w9
+
+＊屋上の狂人反応あふたー２
+：（４）ここにいて、目の前で知覚できるおまえだけを、わたしは信じているよ。
+ここにいなければ信じないよ。
 
 
 
-���ŏ���
+＃最小化
 
-��OnWindowStateRestore
-�F�i�ŏ������畜�A�j
+＊OnWindowStateRestore
+：（最小化から復帰）
 
-���ŏ������畜�A
-�킽���Ƃ��܂��̂�Ԃ��������B
-�A���F�̃R�C���~���Ă���񂾁B���̂Ƃ����܂��́i�Q�j���������ǂ��ɋ����񂾁H\n\n[half]�T�����킽���̐g�ɂ��Ȃ��čl����B
-�i�P�j�킽���͋����ĈÂ������D�����A�Ƃł��v���Ă������H
-
-
+＠最小化から復帰
+わたしとおまえのらぶちゅっちゅ。
+アメ色のコイが降ってくるんだ。そのときおまえは（２）いったいどこに居たんだ？\n\n[half]探したわたしの身にもなって考えろ。
+（１）わたしは狭くて暗い所が好きだ、とでも思っていたか？
+
+
 
-��---------------- install ----------------
-
-��OnInstallBegin
-�F�i��j�V�����������Ⴉ���A���܂��������邢�˂��B
+＃---------------- install ----------------
+
+＊OnInstallBegin
+：（顔）新しいおもちゃかい、おまえも趣味がわるいねえ。
 
-��OnInstallComplete
-���C���X�g�[�������	�ivncall,EscapeSakuraScript,�q�O�j
-���C���X�g�[�������O	�ivncall,EscapeSakuraScript,�q�P�j
-���i�C���X�g�[������ށj�C���X�g�[�������i�C���X�g�[�������O�j
-�F�i��j�S���΂�΂�ɂ��āA������Ǝd��������B\n[half]
-\_q�i�C���X�g�[�������O�j / �i�C���X�g�[������ށj��
-�i�C���X�g�[����ǂ����邩�j\_q
-��---------------- ssp�ȊO�i201410���_�j ----------------
-
-��OnInstallCompleteEx
-���C���X�g�[�������	�ivncall,EscapeSakuraScript,�q�O�j
-���C���X�g�[�������O	�ivncall,EscapeSakuraScript,�q�P�j
-���i�C���X�g�[������ށj�C���X�g�[�������i�C���X�g�[�������O�j
-���i�C���X�g�[������ށj�C���X�g�[�������ėp
-�F�i��j�S���΂�΂�ɂ��āA������Ǝd��������B\n[half]
-\_q�i�C���X�g�[�������O�j / �i�C���X�g�[������ށj��
-�i�C���X�g�[����ǂ����邩�j\_q
-��---------------- ssp�i201410���_�j ----------------
-���x�[�X�E�F�A���ƂɑΉ����킯�Ă��܂�
-�����̗�ł�SSP��materia��crow�̂�
-�������I�ɍ��@�\�ȕʂ̃x�[�X�E�F�A�����J���ꂽ�ꍇ�͒ǉ�����Ȃǂ��Ă�������
+＊OnInstallComplete
+＄インストール物種類	（vncall,EscapeSakuraScript,Ｒ０）
+＄インストール物名前	（vncall,EscapeSakuraScript,Ｒ１）
+＞（インストール物種類）インストール反応（インストール物名前）
+：（顔）全部ばらばらにして、きちんと仕舞ったよ。\n[half]
+\_q（インストール物名前） / （インストール物種類）φ
+（インストール後どうするか）\_q
+＃---------------- ssp以外（201410時点） ----------------
+
+＊OnInstallCompleteEx
+＄インストール物種類	（vncall,EscapeSakuraScript,Ｒ０）
+＄インストール物名前	（vncall,EscapeSakuraScript,Ｒ１）
+＞（インストール物種類）インストール反応（インストール物名前）
+＞（インストール物種類）インストール反応汎用
+：（顔）全部ばらばらにして、きちんと仕舞ったよ。\n[half]
+\_q（インストール物名前） / （インストール物種類）φ
+（インストール後どうするか）\_q
+＃---------------- ssp（201410時点） ----------------
+＃ベースウェアごとに対応をわけています
+＃この例ではSSPとmateriaとcrowのみ
+＃将来的に高機能な別のベースウェアが公開された場合は追加するなどしてください
 
-���C���X�g�[����ǂ����邩
-�iwhen,�i�P��Q�u�C���X�g�[����ǂ����邩�iSender�j�v�̑��݁j==1,�i�C���X�g�[����ǂ����邩�iSender�j�j,�j
+＠インストール後どうするか
+（when,（単語群「インストール後どうするか（Sender）」の存在）==1,（インストール後どうするか（Sender））,）
 
-���C���X�g�[����ǂ����邩SSP
-�iwhen�A�icompare,�i�C���X�g�[������ށj,ghost�j==1||�icompare,�i�C���X�g�[������ށj,shell�j==1||�icompare,�i�C���X�g�[������ށj,balloon�j==1�A\n\n[half]��\q[�؂�ւ�,�C���X�g�[����؂�ւ����SSP]�A�j�iwhen�A�icompare,�i�C���X�g�[������ށj,ghost�j==1�A\n��\q[�Ăяo��,�C���X�g�[����Ăяo����SSP]�A�j�iwhen�A�icompare,�i�C���X�g�[������ށj,ghost�j==1||�icompare,�i�C���X�g�[������ށj,shell�j==1||�icompare,�i�C���X�g�[������ށj,balloon�j==1�A\n��\q[���̂܂�,script:\e]�A�j
-���C���X�g�[����ǂ����邩embryo
-�iwhen�A�icompare,�i�C���X�g�[������ށj,ghost�j==1�A\n\n[half]��\q[�؂�ւ�,�C���X�g�[����؂�ւ����embryo]\n��\q[���̂܂�,�Ƃ����]�A�j
-���C���X�g�[����ǂ����邩crow
-�iwhen�A�icompare,�i�C���X�g�[������ށj,ghost�j==1||�icompare,�i�C���X�g�[������ށj,shell�j==1�A\n\n[half]��\q[�؂�ւ�,�C���X�g�[����؂�ւ����crow]\n��\q[���̂܂�,�Ƃ����]�A�j
+＠インストール後どうするかSSP
+（when、（compare,（インストール物種類）,ghost）==1||（compare,（インストール物種類）,shell）==1||（compare,（インストール物種類）,balloon）==1、\n\n[half]◆\q[切り替え,インストール後切り替えるよSSP]、）（when、（compare,（インストール物種類）,ghost）==1、\n◆\q[呼び出し,インストール後呼び出すよSSP]、）（when、（compare,（インストール物種類）,ghost）==1||（compare,（インストール物種類）,shell）==1||（compare,（インストール物種類）,balloon）==1、\n◆\q[そのまま,script:\e]、）
+＠インストール後どうするかembryo
+（when、（compare,（インストール物種類）,ghost）==1、\n\n[half]◆\q[切り替え,インストール後切り替えるよembryo]\n◆\q[そのまま,とじるよ]、）
+＠インストール後どうするかcrow
+（when、（compare,（インストール物種類）,ghost）==1||（compare,（インストール物種類）,shell）==1、\n\n[half]◆\q[切り替え,インストール後切り替えるよcrow]\n◆\q[そのまま,とじるよ]、）
 
-���C���X�g�[����؂�ւ����SSP
-���C���X�g�[����؂�ւ����SSP�o���[��	�i�C���X�g�[������ށj==balloon
-�F\_q�؂�ւ��܂�...\_q\![change,�i�C���X�g�[������ށj,lastinstalled]
-���C���X�g�[�������	
-���C���X�g�[�������O	
-���C���X�g�[����Ăяo����SSP
-�F\![call,ghost,lastinstalled]\_q�Ăяo���Ă��܂�...\_q
-���C���X�g�[�������	
-���C���X�g�[�������O	
-���C���X�g�[����؂�ւ����SSP�o���[��
-���^�O�ɂ��o���[���؂�ւ�	�C���X�g�[������
-�F\![change,balloon,lastinstalled]
-���C���X�g�[�������	
-���C���X�g�[�������O	
+＊インストール後切り替えるよSSP
+＞インストール後切り替えるよSSPバルーン	（インストール物種類）==balloon
+：\_q切り替えます...\_q\![change,（インストール物種類）,lastinstalled]
+＄インストール物種類	
+＄インストール物名前	
+＊インストール後呼び出すよSSP
+：\![call,ghost,lastinstalled]\_q呼び出しています...\_q
+＄インストール物種類	
+＄インストール物名前	
+＊インストール後切り替えるよSSPバルーン
+＄タグによるバルーン切り替え	インストール直後
+：\![change,balloon,lastinstalled]
+＄インストール物種類	
+＄インストール物名前	
 
 
 
-���C���X�g�[����؂�ւ����embryo
-���C���X�g�[�������	
-���C���X�g�[�������O	
-�F\_q���؂�ւ��܂�...\_q\![change,ghost,�i�q�P�j]
-���؂�ւ��Ώۂ̖��O�ɔ��p�J���}���܂܂��P�[�X�͑Ή��s�\
+＊インストール後切り替えるよembryo
+＄インストール物種類	
+＄インストール物名前	
+：\_q※切り替えます...\_q\![change,ghost,（Ｒ１）]
+＃切り替え対象の名前に半角カンマが含まれるケースは対応不能
 
-���C���X�g�[����؂�ւ����crow
-���C���X�g�[�������	
-���C���X�g�[�������O	
-�F\_q���؂�ւ��܂�...\_q\![change,�i�q�O�j,�i�q�P�j]
-���؂�ւ��Ώۂ̖��O�ɔ��p�J���}���܂܂��P�[�X�͑Ή��s�\
+＊インストール後切り替えるよcrow
+＄インストール物種類	
+＄インストール物名前	
+：\_q※切り替えます...\_q\![change,（Ｒ０）,（Ｒ１）]
+＃切り替え対象の名前に半角カンマが含まれるケースは対応不能
 
-��OnInstallFailure
-�F�i�Q�j�����悱��A�s�Ǖi���B�i�q�O�j���B
-�i�O�j����A�s�Ǖi�Ȃ̂͂��܂���\_q�H
+＊OnInstallFailure
+：（２）何だよこれ、不良品だ。（Ｒ０）だ。
+（０）いや、不良品なのはおまえか\_q？
 
-���C���X�g�[�����s�ӁB�u �i�q�O�j �v\_q
+※インストール失敗φ。「 （Ｒ０） 」\_q
 
-��OnInstallRefuse
-�F�󂯎��܂���A���ʂ܂ł́B
-������ivncall,EscapeSakuraScript,�q�O�j�ɓn���Ȃ����B
-��OnInstallRefuse
-�F����́ivncall,EscapeSakuraScript,�q�O�j�����񂾂��ɓ���Ă���B
-�b�͂������炾�B
-��OnInstallRefuse
-�F�ivncall,EscapeSakuraScript,�q�O�j�Ȃ�󂯎���B
-�������͋����̒n���łˁB
+＊OnInstallRefuse
+：受け取れません、死ぬまでは。
+だから（vncall,EscapeSakuraScript,Ｒ０）に渡しなさい。
+＊OnInstallRefuse
+：これは（vncall,EscapeSakuraScript,Ｒ０）が死んだら墓に入れてくれ。
+話はそこからだ。
+＊OnInstallRefuse
+：（vncall,EscapeSakuraScript,Ｒ０）なら受け取れる。
+もしくは虚無の地平でね。
 
-��----------------  ----------------
+＃----------------  ----------------
 
-��shell�C���X�g�[������TIA
-����O�̃V�F��	�i���݂̃V�F���j
-�����݂̃V�F��	TIA
-�i�V�F����TIA�ɕύX�j\![change,shell,TIA]
+＊shellインストール反応TIA
+＄一つ前のシェル	（現在のシェル）
+＄現在のシェル	TIA
+（シェルをTIAに変更）\![change,shell,TIA]
 
-��shell�C���X�g�[�������}���A
-����O�̃V�F��	�i���݂̃V�F���j
-�����݂̃V�F��	�}���A
-�i�V�F�����}���A�ɕύX�j\![change,shell,�}���A]
+＊shellインストール反応マリア
+＄一つ前のシェル	（現在のシェル）
+＄現在のシェル	マリア
+（シェルをマリアに変更）\![change,shell,マリア]
 
-��shell�C���X�g�[������plant
-����O�̃V�F��	�i���݂̃V�F���j
-�����݂̃V�F��	plant
-�i�V�F����plant�ɕύX�j\![change,shell,plant]
+＊shellインストール反応plant
+＄一つ前のシェル	（現在のシェル）
+＄現在のシェル	plant
+（シェルをplantに変更）\![change,shell,plant]
 
-��shell�C���X�g�[������Margarete
-����O�̃V�F��	�i���݂̃V�F���j
-�����݂̃V�F��	Margarete
-�i�V�F����Margarete�ɕύX�j\![change,shell,Margarete]
+＊shellインストール反応Margarete
+＄一つ前のシェル	（現在のシェル）
+＄現在のシェル	Margarete
+（シェルをMargareteに変更）\![change,shell,Margarete]
 
-��shell�C���X�g�[����������̋��l
-����O�̃V�F��	�i���݂̃V�F���j
-�����݂̃V�F��	����̋��l
-�i�V�F��������̋��l�ɕύX�j\![change,shell,����̋��l]
+＊shellインストール反応屋上の狂人
+＄一つ前のシェル	（現在のシェル）
+＄現在のシェル	屋上の狂人
+（シェルを屋上の狂人に変更）\![change,shell,屋上の狂人]
 
-��----------------  ----------------
-���J���֌W
+＃----------------  ----------------
+＃開発関係
 
-��OnUpdatedataCreating
-�F�܂��E���đS���͂��A�p�ӂ͂������H
+＊OnUpdatedataCreating
+：まわれ右して全速力だ、用意はいいか？
 
-��OnUpdatedataCreated
-�F�i�S�j�����삯�������I
+＊OnUpdatedataCreated
+：（４）さあ駆けだそう！
 
-��OnNarCreating
-�F�l�ߍ��ނ�B
+＊OnNarCreating
+：詰め込むよ。
 
-��OnNarCreated
-�F�l�ߍ��񂾂�B
+＊OnNarCreated
+：詰め込んだよ。
 
-����
+＃他
 
-��OnKeyPress
-���i�q�O�j�������ꂽ
+＊OnKeyPress
+＞（Ｒ０）が押された
 
 
 
-��Ready/Complete/Failure���́i�q�O�j���X�g�͈ȉ�
-��none/changed/timeout/md5 miss/404,403���X�e�[�^�X�R�[�h
-��SSP�ł͏�L�ɉ���fileio/readonly
+＃Ready/Complete/Failure時の（Ｒ０）リストは以下
+＃none/changed/timeout/md5 miss/404,403等ステータスコード
+＃SSPでは上記に加えfileio/readonly
 
-��OnUpdateBegin
-�F�Ƃ�ڂ�߂��B
+＊OnUpdateBegin
+：とんぼを捕るよ。
 
-��OnUpdateReady
-�F���邩�ȁH
+＊OnUpdateReady
+：いるかな？
 
-��OnUpdateComplete
-���X�V�Ȃ�����	�i�q�O�j����none
-�F�߂܂�����B
-����B
+＊OnUpdateComplete
+＞更新なかった	（Ｒ０）＝＝none
+：捕まえたよ。
+そら。
 
-\_q��\q[�X�V�L�^,�X�V�L�^���J��]
-��\q[�Ƃ���,�i�Ƃ����j]\_q
+\_q◆\q[更新記録,更新記録を開く]
+◆\q[とじる,（とじるよ）]\_q
 
-���X�V�Ȃ�����
-�F����Ȃ��̂͂Ȃ���B
+＊更新なかった
+：そんなものはないよ。
 
-\_q���u�i�q�O�j�v\_q
+\_q※「（Ｒ０）」\_q
 
-��OnUpdateFailure
-�F�u�i�q�O�j�v���߂ꂽ��B
+＊OnUpdateFailure
+：「（Ｒ０）」が捕れたよ。
 
-���X�V�L�^���J��
-�F\![open,browser,https://lost-nd-xxx.hateblo.jp/category/%e3%82%b4%e3%83%bc%e3%82%b9%e3%83%88%e6%9b%b4%e6%96%b0%ef%bc%9a%e7%84%a1%e7%9f%a5%e7%84%a1%e8%83%bd]
+＊更新記録を開く
+：\![open,browser,https://lost-nd-xxx.hateblo.jp/category/%e3%82%b4%e3%83%bc%e3%82%b9%e3%83%88%e6%9b%b4%e6%96%b0%ef%bc%9a%e7%84%a1%e7%9f%a5%e7%84%a1%e8%83%bd]
 
 
 
-��---------------- ������X�N���v�g���G�X�P�[�v���� ----------------
-�����������F
-���ivncall,EscapeSakuraScript,�y������̓����Ă���ϐ�/�P��Q/���̖��O�z�j
+＃---------------- さくらスクリプトをエスケープする ----------------
+＃つかいかた：
+＃（vncall,EscapeSakuraScript,【文字列の入っている変数/単語群/文の名前】）
 
-��EscapeSakuraScript
-�ivncall,replace,A0,EscapeSakuraScript_Before,EscapeSakuraScript_After�j
-��EscapeSakuraScript_Before
+＠EscapeSakuraScript
+（vncall,replace,A0,EscapeSakuraScript_Before,EscapeSakuraScript_After）
+＠EscapeSakuraScript_Before
 \
-��EscapeSakuraScript_After
+＠EscapeSakuraScript_After
 \\

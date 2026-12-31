@@ -1,48 +1,48 @@
 
-”sstp‚È‚Ç‚Å%username‚ªw’è‚³‚ê‚½‚Æ‚«‚É•K—v
-—username
-iƒ†[ƒU–¼j
+ï¼ƒsstpãªã©ã§%usernameãŒæŒ‡å®šã•ã‚ŒãŸã¨ãã«å¿…è¦
+ï¼ username
+ï¼ˆãƒ¦ãƒ¼ã‚¶åï¼‰
 
-—sakura.recommendbuttoncaption
-˜A—æ
+ï¼ sakura.recommendbuttoncaption
+é€£çµ¡å…ˆ
 
-—sakura.portalbuttoncaption
-ƒŠƒ“ƒNW
+ï¼ sakura.portalbuttoncaption
+ãƒªãƒ³ã‚¯é›†
 
 
 
-–sakura.recommendsites
-”z•zŒ³
+ï¼Šsakura.recommendsites
+é…å¸ƒå…ƒ
 https://lnx.flop.jp/
 
-–sakura.recommendsites
-XV—š—ğ
+ï¼Šsakura.recommendsites
+æ›´æ–°å±¥æ­´
 https://lost-nd-xxx.hateblo.jp/category/%e3%82%b4%e3%83%bc%e3%82%b9%e3%83%88%e6%9b%b4%e6%96%b0%ef%bc%9a%e7%84%a1%e7%9f%a5%e7%84%a1%e8%83%bd
 
-–sakura.recommendsites
+ï¼Šsakura.recommendsites
 -
 
-–sakura.recommendsites
-ìÒ‚Ö˜A—ƒÓiƒ[ƒ‹ƒtƒH[ƒ€ƒÓj
+ï¼Šsakura.recommendsites
+ä½œè€…ã¸é€£çµ¡Ï†ï¼ˆãƒ¡ãƒ¼ãƒ«ãƒ•ã‚©ãƒ¼ãƒ Ï†ï¼‰
 https://lnx.flop.jp/form/postmail.html
 
 
 
-–sakura.portalsites
-@’Ç‰ÁƒVƒFƒ‹
+ï¼Šsakura.portalsites
+ã€€è¿½åŠ ã‚·ã‚§ãƒ«
 
-–sakura.portalsites
-uTIAv”z•zŒ³@\@n
+ï¼Šsakura.portalsites
+ã€ŒTIAã€é…å¸ƒå…ƒã€€â€•ã€€n
 http://yyy.tsuchigumo.com/n/
 
-–sakura.portalsites
-uplantv¦ƒS[ƒXƒgìÒƒTƒCƒg‚É‚Ä‘ã—”z•z’†
+ï¼Šsakura.portalsites
+ã€Œplantã€â€»ã‚´ãƒ¼ã‚¹ãƒˆä½œè€…ã‚µã‚¤ãƒˆã«ã¦ä»£ç†é…å¸ƒä¸­
 http://lnx.flop.jp/ukgk/nowish.htm#shell
 
-–sakura.portalsites
-uMargaretev”z•zŒ³@\@AS PIE
+ï¼Šsakura.portalsites
+ã€ŒMargareteã€é…å¸ƒå…ƒã€€â€•ã€€AS PIE
 https://nanjo-as-pie.jimdofree.com/
 
-–sakura.portalsites
-u‰®ã‚Ì‹¶lv”z•zŒ³@\@‹tŒõƒcƒ”ƒF[ƒg
+ï¼Šsakura.portalsites
+ã€Œå±‹ä¸Šã®ç‹‚äººã€é…å¸ƒå…ƒã€€â€•ã€€é€†å…‰ãƒ„ãƒ´ã‚§ãƒ¼ãƒˆ
 http://wei.xxxxxxxx.jp/

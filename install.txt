@@ -1,5 +1,5 @@
-charset,Shift_JIS
+charset,UTF-8
 type,ghost
-name,全治全快中庸中立無知無能
+name,蜈ｨ豐ｻ蜈ｨ蠢ｫ荳ｭ蠎ｸ荳ｭ遶狗┌遏･辟｡閭ｽ
 directory,no_wish
 refresh,0

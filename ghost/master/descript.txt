@@ -1,15 +1,16 @@
-charset,Shift_JIS
+charset,UTF-8
+readme.charset,UTF-8
 
 craftman,lost_nd_xxx
-craftmanw,ろすえん
+craftmanw,繧阪☆縺医ｓ
 craftmanurl,https://lnx.flop.jp/
 homeurl,https://lnx.flop.jp/ukgk/ghost/no_wish/
 
-name,全治全快中庸中立無知無能
+name,蜈ｨ豐ｻ蜈ｨ蠢ｫ荳ｭ蠎ｸ荳ｭ遶狗┌遏･辟｡閭ｽ
 type,ghost
 
-sakura.name,カナタノカナタ
-kero.name,鏡
+sakura.name,繧ｫ繝翫ち繝弱き繝翫ち
+kero.name,髀｡
 
 shiori,satori.dll
 icon,zcm.ico

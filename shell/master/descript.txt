@@ -1,5 +1,6 @@
-charset,Shift_JIS
+charset,UTF-8
+readme.charset,UTF-8
 type,shell
 name,master
 craftman,lost_nd_xxx
-craftmanw,‚ë‚·‚¦‚ñ
+craftmanw,ã‚ã™ãˆã‚“
