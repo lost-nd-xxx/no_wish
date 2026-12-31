@@ -1,0 +1,12 @@
+//meta info
+type,ghost
+name,全治全快中庸中立無知無能
+uuid,GWtL5jo3DzYMbbj4ASbUtw==
+sakura.name,カナタノカナタ
+kero.name,鏡
+has_terms,0
+craftman,ろすえん
+craftmanurl,https://lnx.flop.jp/
+homeurl,https://raw.githubusercontent.com/lost-nd-xxx/no_wish/main/
+languages,Japanese
+tags,original

@@ -424,7 +424,7 @@ Have a bad dream!
 ：「（Ｒ０）」が捕れたよ。
 
 ＊更新記録を開く
-：\![open,browser,https://lost-nd-xxx.hateblo.jp/category/%e3%82%b4%e3%83%bc%e3%82%b9%e3%83%88%e6%9b%b4%e6%96%b0%ef%bc%9a%e7%84%a1%e7%9f%a5%e7%84%a1%e8%83%bd]
+：\![open,browser,https://github.com/lost-nd-xxx/no_wish/releases]
 
 
 
